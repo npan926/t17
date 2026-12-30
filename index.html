@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tổng Hợp Liên Kết Của Tôi</title>
+    <!-- Thư viện icon FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            /* Màu nền gradient hiện đại */
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 480px;
+            text-align: center;
+        }
+
+        /* Ảnh đại diện */
+        .avatar {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #38bdf8;
+            box-shadow: 0 4px 15px rgba(56, 189, 248, 0.3);
+            margin-bottom: 16px;
+        }
+
+        /* Tên và mô tả */
+        h1 {
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+            color: #f8fafc;
+        }
+
+        p.bio {
+            font-size: 0.95rem;
+            color: #94a3b8;
+            margin-bottom: 30px;
+            line-height: 1.5;
+        }
+
+        /* Danh sách các nút link */
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 15px 20px;
+            border-radius: 12px;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: all 0.25s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .link-item i {
+            position: absolute;
+            left: 20px;
+            font-size: 1.2rem;
+            color: #38bdf8;
+        }
+
+        .link-item:hover {
+            background: rgba(56, 189, 248, 0.2);
+            border-color: #38bdf8;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Chân trang */
+        footer {
+            margin-top: 40px;
+            font-size: 0.85rem;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Thay đường dẫn ảnh đại diện của bạn vào src -->
+        <img src="https://ui-avatars.com/api/?name=Ten+Cua+Ban&background=38bdf8&color=fff&size=200" alt="Avatar" class="avatar">
+        
+        <!-- Thay tên và mô tả ngắn -->
+        <h1>Tên Của Bạn</h1>
+        <p class="bio">Chào mừng bạn đến với trang tổng hợp các liên kết, tài liệu và mạng xã hội của mình.</p>
+
+        <!-- Danh sách các liên kết: Copy một thẻ <a> để thêm link mới -->
+        <div class="links">
+            <a href="https://www.mediafire.com/file/8yraq4ykx168vl6/Lu%25CC%259Bu_tru%25CC%259B%25CC%2583.zip/file" target="_blank" class="link-item">
+                <i class="fab fa-facebook"></i> Facebook Cá Nhân
+            </a>
+
+            <a href="https://youtube.com" target="_blank" class="link-item">
+                <i class="fab fa-youtube"></i> Kênh YouTube
+            </a>
+
+            <a href="https://zalo.me" target="_blank" class="link-item">
+                <i class="fas fa-comment-dots"></i> Liên hệ qua Zalo
+            </a>
+
+            <a href="https://github.com" target="_blank" class="link-item">
+                <i class="fab fa-github"></i> Dự án trên GitHub
+            </a>
+
+            <a href="mailto:emailcuaban@gmail.com" class="link-item">
+                <i class="fas fa-envelope"></i> Gửi Email cho mình
+            </a>
+        </div>
+
+        <footer>
+            &copy; 2026 - Được tạo bởi Tên Của Bạn
+        </footer>
+    </div>
+
+</body>
+</html>
